@@ -9,7 +9,7 @@ Chỉ dành cho kênh truyện ma Tạp Hóa Âm Phủ. Không bao giờ dùng c
 | `4_DaDung/<TenTruyen>.txt` | Claude | Dấu "đã dựng xong" + 3 link video. |
 | nhánh `<TenTruyen>` | Claude | 3 video: `<TenTruyen>.mp4` (ngang, YouTube/Facebook), `<TenTruyen>_TikTok_Doc.mp4` (dọc trọn bộ, TikTok), `<TenTruyen>_Shorts.mp4` (Shorts/Reels/TikTok). |
 
-Claude tự kiểm tra kho lúc khoảng 8h sáng và 8h tối (giờ Việt Nam). Thấy giọng đọc mới thì dựng video và đưa lên nhánh mới.
+Claude tự kiểm tra kho 3 lần mỗi ngày: khoảng 7:34, 11:34 và 19:34 (giờ Việt Nam). Thấy giọng đọc mới thì dựng video và đưa lên nhánh mới.
 Muse đăng xong thì tự xóa nhánh video của truyện đó.
 
 Link tải video: `https://github.com/bull6789/VideoMa/raw/<TenTruyen>/<TenFile>.mp4`
