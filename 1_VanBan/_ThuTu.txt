@@ -1,10 +1,2 @@
 # Thu tu dung (Claude chat sap). Moi lan chay tu dong chi dung 1 truyen.
-CuocGoiSuaDo2hSang
-TiengGoiTenNgoaiBoTre
-ThangMayDungTangToiOm
-DanLanhNhumTocUot
-BaChiecTieuSanhTamGiac
-PhongTroGiaReToGiayDo
-CongHauDamThangGoMa
-BaDauHieuChungCu
-CaTrucDemBongNguoiQuayLung
+# Hien chua co truyen moi. Cho Thuong chot huong truyen moi.
